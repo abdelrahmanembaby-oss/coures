@@ -88,59 +88,58 @@ dialog{background:var(--white);border-radius:14px;padding:18px}dialog::backdrop{
 .pricing-block,.registration,.instructors,.faq{max-width:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-.curriculum-columns-section{background:var(--pale)}
-.curriculum-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.curriculum-columns-section{background:var(--pale);padding-block:60px}
+.curriculum-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
 .curriculum-stage{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:16px;background:var(--white);overflow:hidden}
-.curriculum-stage-head{padding:26px 26px 23px;border-bottom:1px solid var(--line);background:var(--cream);min-height:232px;display:flex;flex-direction:column;align-items:flex-start}
-.curriculum-stage-top{display:flex;justify-content:space-between;align-items:center;width:100%;color:var(--brand);margin-bottom:17px}
-.curriculum-stage-top svg{width:27px;height:27px}
-.curriculum-stage-number{font-size:13px;font-weight:600;width:35px;height:35px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%}
-.curriculum-stage-head h3{font-size:27px;line-height:1.5;font-weight:600;margin:0 0 8px;color:var(--ink)}
-.curriculum-stage-head p{font-size:15px;line-height:1.8;color:var(--muted);margin:0 0 18px}
-.curriculum-range{display:flex;gap:8px;align-items:center;color:var(--brand);font-size:12px;margin-top:auto}
+.curriculum-stage-head{padding:18px 20px;border-bottom:1px solid var(--line);background:var(--cream);display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start;gap:0 14px}
+.curriculum-stage-top{grid-column:2;grid-row:1/4;display:flex;flex-direction:column;align-items:center;gap:13px;color:var(--brand)}
+.curriculum-stage-top svg{width:22px;height:22px}
+.curriculum-stage-number{font-size:13px;font-weight:600;width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%}
+.curriculum-stage-head h3{grid-column:1;font-size:23px;line-height:1.45;font-weight:600;margin:0 0 5px;color:var(--ink)}
+.curriculum-stage-head p{grid-column:1;font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 10px}
+.curriculum-range{grid-column:1;display:flex;gap:8px;align-items:center;color:var(--brand);font-size:12px;margin-top:auto}
 .curriculum-range b{font-weight:600;font-variant-numeric:tabular-nums}
-.curriculum-stage-body{padding:5px 26px 24px}
-.curriculum-unit{display:flex;align-items:flex-start;gap:13px;padding:20px 0;border-bottom:1px solid var(--line);min-width:0}
+.curriculum-stage-body{padding:0 20px 16px}
+.curriculum-unit{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);min-width:0}
 .curriculum-unit:last-child{border-bottom:0;padding-bottom:0}
 .curriculum-unit-number{flex:none;font-size:12px;line-height:1.8;font-weight:600;color:var(--brand);padding-top:3px}
-.curriculum-unit h4{font-size:17px;line-height:1.65;font-weight:600;color:var(--ink);margin:0 0 7px}
-.curriculum-unit p{font-size:14px;line-height:1.9;margin:0;color:var(--muted)}
+.curriculum-unit h4{font-size:16px;line-height:1.5;font-weight:600;color:var(--ink);margin:0 0 4px}
+.curriculum-unit p{font-size:14px;line-height:1.7;margin:0;color:var(--muted)}
 .curriculum-unit-emphasis h4{color:var(--brand)}
-.curriculum-major-unit h4{font-size:21px;line-height:1.6}.curriculum-major-unit p{font-size:15px;line-height:1.9}
-.curriculum-process{margin-top:25px;padding:23px 20px;background:var(--cream);border-radius:10px}
-.curriculum-process>h4{font-size:14px;font-weight:600;color:var(--brand);margin:0 0 23px}
+.curriculum-major-unit h4{font-size:18px;line-height:1.5}.curriculum-major-unit p{font-size:14px;line-height:1.7}
+.curriculum-process{margin-top:14px;padding:16px;background:var(--cream);border-radius:10px}
+.curriculum-process>h4{font-size:13px;font-weight:600;color:var(--brand);margin:0 0 14px}
 .curriculum-process ol{counter-reset:process;list-style:none;margin:0;padding:0}
-.curriculum-process li{counter-increment:process;position:relative;padding:0 0 27px;padding-inline-start:38px;min-width:0}
+.curriculum-process li{counter-increment:process;position:relative;padding:0 0 16px;padding-inline-start:32px;min-width:0}
 .curriculum-process li:last-child{padding-bottom:0}
-.curriculum-process li:before{content:counter(process);position:absolute;inset-inline-start:0;top:1px;display:grid;place-items:center;width:25px;height:25px;border:1px solid #98bdc9;background:var(--white);border-radius:50%;color:var(--brand);font-size:11px;z-index:1}
-.curriculum-process li:not(:last-child):after{content:"";position:absolute;inset-inline-start:12px;top:26px;bottom:0;border-inline-start:1px solid var(--line)}
-.curriculum-process strong{font-size:16px;font-weight:600;line-height:1.7;color:var(--ink)}
-.curriculum-process p{font-size:14px;line-height:1.85;color:var(--muted);margin:5px 0 0}
-.curriculum-stage-result{margin-top:auto;padding:22px 26px;background:var(--cta);border-top:1px solid var(--line)}
-.curriculum-stage-result span{display:block;color:var(--brand);font-size:12px;margin-bottom:8px}
-.curriculum-stage-result strong{display:block;font-size:15px;font-weight:600;line-height:1.9;color:var(--ink)}
-.curriculum-columns-footer{display:flex;align-items:center;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:25px;margin-top:30px}
+.curriculum-process li:before{content:counter(process);position:absolute;inset-inline-start:0;top:1px;display:grid;place-items:center;width:22px;height:22px;border:1px solid #98bdc9;background:var(--white);border-radius:50%;color:var(--brand);font-size:11px;z-index:1}
+.curriculum-process li:not(:last-child):after{content:"";position:absolute;inset-inline-start:10px;top:23px;bottom:0;border-inline-start:1px solid var(--line)}
+.curriculum-process strong{font-size:15px;font-weight:600;line-height:1.6;color:var(--ink)}
+.curriculum-process p{font-size:13px;line-height:1.7;color:var(--muted);margin:3px 0 0}
+.curriculum-stage-result{margin-top:auto;padding:14px 20px;background:var(--cta);border-top:1px solid var(--line)}
+.curriculum-stage-result span{display:block;color:var(--brand);font-size:12px;margin-bottom:4px}
+.curriculum-stage-result strong{display:block;font-size:14px;font-weight:600;line-height:1.7;color:var(--ink)}
+.curriculum-columns-footer{display:flex;align-items:center;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:20px;margin-top:20px}
 .curriculum-columns-footer strong{font-size:17px;font-weight:600}.curriculum-columns-footer p{font-size:13px;margin-top:5px}
 .curriculum-columns-note{font-size:12px;line-height:1.9;margin-top:15px;color:var(--muted)}
-.curriculum-recognition{margin-top:28px;padding:30px;border-radius:16px;background:var(--white);border:1px solid var(--line)}
-.recognition-heading{display:flex;align-items:flex-start;gap:17px;margin-bottom:25px}
-.recognition-emblem{width:52px;height:52px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--cta);color:var(--brand)}
-.recognition-emblem svg{width:28px;height:28px}
-.recognition-heading h3{font-size:24px;font-weight:600;line-height:1.5;margin:0 0 7px;color:var(--ink)}
-.recognition-heading p{font-size:14px;line-height:1.9;color:var(--muted);margin:0;max-width:850px}
-.recognition-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0}
-.recognition-categories li{display:flex;align-items:flex-start;gap:15px;min-width:0;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:24px 20px}
-.recognition-category-icon{display:grid;place-items:center;width:40px;height:40px;flex:none;border:1px solid var(--line);border-radius:10px;background:var(--white);color:var(--brand)}
-.recognition-category-icon svg{width:23px;height:23px}
-.recognition-categories h4{font-size:19px;font-weight:600;line-height:1.6;color:var(--ink);margin:0 0 7px}
-.recognition-categories p{font-size:14px;line-height:1.85;color:var(--muted);margin:0}
-@media(max-width:1100px){.recognition-categories li{flex-direction:column;padding:21px 18px}.recognition-categories h4{font-size:18px}}
-@media(max-width:750px){.recognition-categories{grid-template-columns:1fr;gap:12px}.recognition-categories li{flex-direction:row;padding:20px}.recognition-heading{gap:14px}}
-@media(max-width:600px){.curriculum-recognition{padding:22px 16px;margin-top:22px;border-radius:12px}.recognition-heading{flex-direction:column;gap:13px;margin-bottom:21px}.recognition-heading h3{font-size:23px}.recognition-heading p{font-size:14px}.recognition-categories li{padding:18px 15px;gap:13px}.recognition-categories h4{font-size:18px}.recognition-categories p{font-size:13px}}
+/* Compact recognition row: three circles beside the explanation. */
+.curriculum-recognition{display:flex;align-items:center;justify-content:space-between;gap:20px 28px;margin-top:20px;padding:18px 22px;border-radius:12px;background:var(--white);border:1px solid var(--line)}
+.recognition-heading{display:flex;align-items:flex-start;gap:11px;min-width:0;flex:1}
+.recognition-emblem{display:grid;place-items:center;width:28px;height:28px;flex:none;color:var(--brand);margin-top:2px}
+.recognition-emblem svg{width:24px;height:24px}
+.recognition-heading h3{font-size:19px;font-weight:600;line-height:1.5;margin:0 0 5px;color:var(--ink)}
+.recognition-heading p{font-size:13px;line-height:1.8;color:var(--muted);margin:0;max-width:760px}
+.recognition-categories{display:flex;align-items:flex-start;justify-content:center;gap:16px;list-style:none;padding:0;margin:0;flex:none}
+.recognition-categories li{display:flex;flex-direction:column;align-items:center;gap:7px;width:108px;min-width:0;text-align:center}
+.recognition-category-icon{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:var(--cream);color:var(--brand)}
+.recognition-category-icon svg{width:19px;height:19px}
+.recognition-categories h4{font-size:12px;font-weight:500;line-height:1.6;color:var(--ink);margin:0}
+@media(max-width:1000px){.curriculum-recognition{flex-direction:column;align-items:stretch;gap:16px}.recognition-categories{justify-content:flex-start;gap:12px}.recognition-categories li{width:auto;flex:1;max-width:160px}}
+@media(max-width:600px){.curriculum-recognition{padding:17px 15px;margin-top:16px}.recognition-heading{gap:9px}.recognition-heading h3{font-size:18px}.recognition-heading p{font-size:12px;line-height:1.8}.recognition-categories{gap:8px}.recognition-categories li{max-width:none}.recognition-categories h4{font-size:11px}.recognition-category-icon{width:34px;height:34px}}
 @supports(grid-template-rows:subgrid){@media(min-width:1001px){.curriculum-columns{row-gap:0}.curriculum-stage{display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:0}.curriculum-stage-result{margin-top:0}}}
-@media(max-width:1200px){.curriculum-columns{gap:16px}.curriculum-stage-head{padding:23px 20px;min-height:255px}.curriculum-stage-head h3{font-size:24px}.curriculum-stage-body{padding-inline:20px}.curriculum-stage-result{padding-inline:20px}.curriculum-unit{gap:10px}.curriculum-unit h4{font-size:16px}.curriculum-process{padding-inline:15px}}
-@media(max-width:1000px){.curriculum-columns{grid-template-columns:1fr;max-width:740px;margin:auto;gap:22px}.curriculum-stage-head{min-height:0;padding:25px}.curriculum-stage-head h3{font-size:27px}.curriculum-stage-body{padding-inline:25px}.curriculum-unit h4{font-size:18px}.curriculum-unit p{font-size:15px}.curriculum-process{margin-top:22px;padding:23px}.curriculum-stage-result{padding:22px 25px}}
-@media(max-width:600px){.curriculum-stage{border-radius:12px}.curriculum-stage-head{padding:22px 20px}.curriculum-stage-head h3{font-size:25px}.curriculum-stage-body{padding:0 20px 23px}.curriculum-unit h4{font-size:17px}.curriculum-unit p{font-size:14px}.curriculum-unit{gap:10px}.curriculum-major-unit h4{font-size:20px}.curriculum-stage-result{padding:20px}.curriculum-process{padding:20px 16px}.curriculum-columns-footer{flex-direction:column;align-items:stretch;gap:19px}.curriculum-columns-footer .btn{width:100%}.curriculum-columns-note{font-size:12px}}
+@media(max-width:1200px){.curriculum-columns{gap:14px}.curriculum-stage-head{padding:17px 18px;gap:0 10px}.curriculum-stage-head h3{font-size:21px}.curriculum-stage-body{padding-inline:18px}.curriculum-stage-result{padding-inline:18px}.curriculum-process{padding:14px}}
+@media(max-width:1000px){.curriculum-columns{grid-template-columns:1fr;max-width:740px;margin:auto;gap:16px}.curriculum-stage-head{padding:18px 22px}.curriculum-stage-head h3{font-size:23px}.curriculum-stage-body{padding-inline:22px}.curriculum-process{margin-top:14px;padding:16px}.curriculum-stage-result{padding:14px 22px}}
+@media(max-width:600px){.curriculum-columns-section{padding-block:40px}.curriculum-stage{border-radius:12px}.curriculum-stage-head{padding:17px 18px}.curriculum-stage-head h3{font-size:22px}.curriculum-stage-head p{font-size:13px}.curriculum-stage-body{padding:0 18px 14px}.curriculum-unit h4{font-size:16px}.curriculum-unit p{font-size:14px}.curriculum-unit{gap:9px;padding-block:11px}.curriculum-major-unit h4{font-size:18px}.curriculum-stage-result{padding:13px 18px}.curriculum-process{padding:15px}.curriculum-columns-footer{flex-direction:column;align-items:stretch;gap:16px}.curriculum-columns-footer .btn{width:100%}.curriculum-columns-note{font-size:12px}}
 
 .experience-section{background:var(--cream)}
 .experience-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:35px;max-width:none;margin-bottom:32px;text-align:start}
@@ -354,9 +353,9 @@ html[dir=ltr] .experience-section .gallery :is(.image-button:first-child,.galler
   <aside class="curriculum-recognition" aria-labelledby="recognitionTitle">
     <div class="recognition-heading"><span class="recognition-emblem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0V3ZM7 5H3v3a4 4 0 0 0 4 4M17 5h4v3a4 4 0 0 1-4 4M12 15v6M8 21h8"/></svg></span><div><h3 id="recognitionTitle">تقدير المشروعات المتميزة</h3><p>تخضع المشروعات للمراجعة والتقييم. يمكن للمتميزين الحصول على رصيد إضافي وتقدير من الأكاديمية.</p></div></div>
     <ul class="recognition-categories">
-      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 12l2 2 4-4M9 17h6"/></svg></span><div><h4>أفضل مشروع تطبيقي</h4><p>تطبيق ما تعلّمته على مشكلة واقعية في تخصصك.</p></div></li>
-      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="5" rx="1"/><rect x="2" y="17" width="7" height="5" rx="1"/><rect x="15" y="17" width="7" height="5" rx="1"/><path d="M12 7v5M5.5 17v-5h13v5"/></svg></span><div><h4>أفضل سير عمل</h4><p>حل موثّق وقابل للاختبار وإعادة الاستخدام.</p></div></li>
-      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14a7 7 0 1 1 8 0c-1 .7-1 2-1 3H9c0-1 0-2.3-1-3ZM9 20h6M10 23h4M12 7v5M10 10l2 2 2-2"/></svg></span><div><h4>أكثر الأفكار ابتكارًا</h4><p>معالجة مبتكرة لمشكلة مرتبطة بمجالك.</p></div></li>
+      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 12l2 2 4-4M9 17h6"/></svg></span><div><h4>أفضل مشروع تطبيقي</h4></div></li>
+      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="5" rx="1"/><rect x="2" y="17" width="7" height="5" rx="1"/><rect x="15" y="17" width="7" height="5" rx="1"/><path d="M12 7v5M5.5 17v-5h13v5"/></svg></span><div><h4>أفضل سير عمل</h4></div></li>
+      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14a7 7 0 1 1 8 0c-1 .7-1 2-1 3H9c0-1 0-2.3-1-3ZM9 20h6M10 23h4M12 7v5M10 10l2 2 2-2"/></svg></span><div><h4>أكثر الأفكار ابتكارًا</h4></div></li>
     </ul>
   </aside>
   <div class="curriculum-columns-footer"><div><strong>24 ساعة تدريب مباشر</strong><p>مع وقت إضافي للتطبيق والتقييمات حسب المشروع.</p></div><a class="btn" href="#register">ابدأ رحلتك <span aria-hidden="true">←</span></a></div>
