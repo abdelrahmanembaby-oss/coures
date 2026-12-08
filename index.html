@@ -122,15 +122,21 @@ dialog{background:var(--white);border-radius:14px;padding:18px}dialog::backdrop{
 .curriculum-columns-footer{display:flex;align-items:center;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:25px;margin-top:30px}
 .curriculum-columns-footer strong{font-size:17px;font-weight:600}.curriculum-columns-footer p{font-size:13px;margin-top:5px}
 .curriculum-columns-note{font-size:12px;line-height:1.9;margin-top:15px;color:var(--muted)}
-.curriculum-recognition{display:flex;align-items:center;justify-content:space-between;gap:28px 45px;margin-top:26px;padding:28px 32px;border-radius:12px;background:#e0eeeb;border:1px solid #d0e3de}
-.recognition-copy{min-width:0;max-width:760px}
-.recognition-copy svg{display:block;width:32px;height:32px;color:var(--brand);margin-bottom:9px}
-.recognition-copy h3{font-size:23px;font-weight:600;line-height:1.5;margin:0 0 8px;color:var(--ink)}
-.recognition-copy p{font-size:15px;line-height:1.9;color:var(--ink);margin:0}
-.recognition-categories{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0;flex-shrink:0;max-width:45%}
-.recognition-categories li{background:var(--white);border:1px solid #d5e5e1;border-radius:6px;padding:11px 15px;font-size:14px;line-height:1.7;color:var(--ink)}
-@media(max-width:1100px){.curriculum-recognition{align-items:flex-start;flex-direction:column;gap:22px}.recognition-copy{max-width:none}.recognition-categories{max-width:100%}}
-@media(max-width:600px){.curriculum-recognition{padding:23px 20px;margin-top:22px;gap:20px}.recognition-copy h3{font-size:21px}.recognition-copy p{font-size:14px}.recognition-categories{gap:8px}.recognition-categories li{font-size:13px;padding:9px 12px}}
+.curriculum-recognition{margin-top:28px;padding:30px;border-radius:16px;background:var(--white);border:1px solid var(--line)}
+.recognition-heading{display:flex;align-items:flex-start;gap:17px;margin-bottom:25px}
+.recognition-emblem{width:52px;height:52px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--cta);color:var(--brand)}
+.recognition-emblem svg{width:28px;height:28px}
+.recognition-heading h3{font-size:24px;font-weight:600;line-height:1.5;margin:0 0 7px;color:var(--ink)}
+.recognition-heading p{font-size:14px;line-height:1.9;color:var(--muted);margin:0;max-width:850px}
+.recognition-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0}
+.recognition-categories li{display:flex;align-items:flex-start;gap:15px;min-width:0;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:24px 20px}
+.recognition-category-icon{display:grid;place-items:center;width:40px;height:40px;flex:none;border:1px solid var(--line);border-radius:10px;background:var(--white);color:var(--brand)}
+.recognition-category-icon svg{width:23px;height:23px}
+.recognition-categories h4{font-size:19px;font-weight:600;line-height:1.6;color:var(--ink);margin:0 0 7px}
+.recognition-categories p{font-size:14px;line-height:1.85;color:var(--muted);margin:0}
+@media(max-width:1100px){.recognition-categories li{flex-direction:column;padding:21px 18px}.recognition-categories h4{font-size:18px}}
+@media(max-width:750px){.recognition-categories{grid-template-columns:1fr;gap:12px}.recognition-categories li{flex-direction:row;padding:20px}.recognition-heading{gap:14px}}
+@media(max-width:600px){.curriculum-recognition{padding:22px 16px;margin-top:22px;border-radius:12px}.recognition-heading{flex-direction:column;gap:13px;margin-bottom:21px}.recognition-heading h3{font-size:23px}.recognition-heading p{font-size:14px}.recognition-categories li{padding:18px 15px;gap:13px}.recognition-categories h4{font-size:18px}.recognition-categories p{font-size:13px}}
 @supports(grid-template-rows:subgrid){@media(min-width:1001px){.curriculum-columns{row-gap:0}.curriculum-stage{display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:0}.curriculum-stage-result{margin-top:0}}}
 @media(max-width:1200px){.curriculum-columns{gap:16px}.curriculum-stage-head{padding:23px 20px;min-height:255px}.curriculum-stage-head h3{font-size:24px}.curriculum-stage-body{padding-inline:20px}.curriculum-stage-result{padding-inline:20px}.curriculum-unit{gap:10px}.curriculum-unit h4{font-size:16px}.curriculum-process{padding-inline:15px}}
 @media(max-width:1000px){.curriculum-columns{grid-template-columns:1fr;max-width:740px;margin:auto;gap:22px}.curriculum-stage-head{min-height:0;padding:25px}.curriculum-stage-head h3{font-size:27px}.curriculum-stage-body{padding-inline:25px}.curriculum-unit h4{font-size:18px}.curriculum-unit p{font-size:15px}.curriculum-process{margin-top:22px;padding:23px}.curriculum-stage-result{padding:22px 25px}}
@@ -346,8 +352,12 @@ html[dir=ltr] .experience-section .gallery :is(.image-button:first-child,.galler
     </article>
   </div>
   <aside class="curriculum-recognition" aria-labelledby="recognitionTitle">
-    <div class="recognition-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0V3ZM7 5H3v3a4 4 0 0 0 4 4M17 5h4v3a4 4 0 0 1-4 4M12 15v6M8 21h8"/></svg><h3 id="recognitionTitle">تقدير المشروعات المتميزة</h3><p>تخضع المشروعات للمراجعة والتقييم. يمكن للمتميزين الحصول على رصيد إضافي وتقدير من الأكاديمية.</p></div>
-    <ul class="recognition-categories"><li>أفضل مشروع تطبيقي</li><li>أفضل سير عمل</li><li>أكثر الأفكار ابتكارًا</li></ul>
+    <div class="recognition-heading"><span class="recognition-emblem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0V3ZM7 5H3v3a4 4 0 0 0 4 4M17 5h4v3a4 4 0 0 1-4 4M12 15v6M8 21h8"/></svg></span><div><h3 id="recognitionTitle">تقدير المشروعات المتميزة</h3><p>تخضع المشروعات للمراجعة والتقييم. يمكن للمتميزين الحصول على رصيد إضافي وتقدير من الأكاديمية.</p></div></div>
+    <ul class="recognition-categories">
+      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 12l2 2 4-4M9 17h6"/></svg></span><div><h4>أفضل مشروع تطبيقي</h4><p>تطبيق ما تعلّمته على مشكلة واقعية في تخصصك.</p></div></li>
+      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="5" rx="1"/><rect x="2" y="17" width="7" height="5" rx="1"/><rect x="15" y="17" width="7" height="5" rx="1"/><path d="M12 7v5M5.5 17v-5h13v5"/></svg></span><div><h4>أفضل سير عمل</h4><p>حل موثّق وقابل للاختبار وإعادة الاستخدام.</p></div></li>
+      <li><span class="recognition-category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14a7 7 0 1 1 8 0c-1 .7-1 2-1 3H9c0-1 0-2.3-1-3ZM9 20h6M10 23h4M12 7v5M10 10l2 2 2-2"/></svg></span><div><h4>أكثر الأفكار ابتكارًا</h4><p>معالجة مبتكرة لمشكلة مرتبطة بمجالك.</p></div></li>
+    </ul>
   </aside>
   <div class="curriculum-columns-footer"><div><strong>24 ساعة تدريب مباشر</strong><p>مع وقت إضافي للتطبيق والتقييمات حسب المشروع.</p></div><a class="btn" href="#register">ابدأ رحلتك <span aria-hidden="true">←</span></a></div>
   <p class="curriculum-columns-note">يشمل البرنامج حقيبة قوالب وأدلة، ورصيد منصة للتدريب والمشروع. تُشارك تفاصيل الرصيد مع المقبولين قبل التأكيد.</p>
