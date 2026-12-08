@@ -249,6 +249,18 @@ dialog{background:var(--white);border-radius:14px;padding:18px}dialog::backdrop{
 .backgrounds-note strong{color:var(--ink);font-weight:600}
 @media(max-width:600px){.backgrounds-section .section-head{margin-bottom:22px}.backgrounds-list{gap:8px}.backgrounds-list li{padding:10px 13px;font-size:14px}.backgrounds-note{margin-top:24px;font-size:15px}}
 
+/* Large portrait cards matching the supplied reference. */
+#instructors .instructors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:1080px;margin-inline:auto;gap:20px}
+#instructors .instructor{display:flex;flex-direction:column;align-items:stretch;padding:0;min-width:0;border:1px solid var(--line);border-radius:8px;background:var(--white);overflow:hidden}
+#instructors .instructor>img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:center 28%;border-radius:0;filter:grayscale(1)}
+#instructors .instructor .card-inner{padding:28px 25px;flex:1;text-align:start}
+#instructors .instructor h3{font-size:25px;line-height:1.5;font-weight:500;margin:0;color:var(--ink)}
+#instructors .instructor p{font-size:17px;line-height:1.8;margin:10px 0 0;color:var(--muted)}
+html[dir=rtl] #instructors .instructor .en{text-align:right}
+html[dir=ltr] #instructors .instructor .en{text-align:left}
+@media(max-width:900px){#instructors .instructor .card-inner{padding:24px 21px}#instructors .instructor h3{font-size:23px}}
+@media(max-width:700px){#instructors .instructors{grid-template-columns:1fr;max-width:530px;gap:24px}#instructors .instructor .card-inner{padding:22px}#instructors .instructor h3{font-size:23px}#instructors .instructor p{font-size:16px;margin-top:7px}}
+
 </style><link rel="alternate" hreflang="ar" href="index.html"><link rel="alternate" hreflang="en" href="en.html"><style>.language-switch{display:inline-flex;align-items:center;justify-content:center;min-width:78px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--white);font-size:14px;font-weight:600;color:var(--brand);flex:none;transition:background .18s,border-color .18s}
 .language-switch:hover{background:var(--cta);border-color:var(--brand);text-decoration:none}
 html[lang=ar] .eyebrow[lang=ar],html[lang=ar] .cert .eyebrow{letter-spacing:0}
