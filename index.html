@@ -227,6 +227,21 @@ html[dir=rtl] .wheel-node{direction:rtl}
 @media(max-width:800px){.fee-option{grid-template-columns:22px minmax(0,1fr);gap:12px 16px;padding:20px}.fee-comparison{grid-column:2;justify-content:flex-start;gap:24px}.fee-current{min-width:0}.fee-current strong{font-size:45px}.fee-before{min-width:75px}.fee-category>strong{font-size:21px}.fee-decision-amount strong{font-size:50px}}
 @media(max-width:600px){.hero-fee-guide{padding-top:16px;margin-top:17px}.hero-fee-guide>div{font-size:13px;gap:5px 8px}.hero-fee-guide strong{font-size:35px}.hero-fee-guide a{font-size:12px;margin-inline-start:0}.hero-fee-guide>p{font-size:11px;gap:3px 9px}.hero-fee-deadline{padding-inline-start:9px}.pricing-clear .pricing-main{padding:21px 15px}.fee-option{padding:18px 15px;gap:12px;min-height:0;border-radius:10px}.fee-category>strong{font-size:20px}.fee-category>small{font-size:12px}.fee-comparison{gap:22px}.fee-before{min-width:62px}.fee-before small{font-size:11px}.fee-before s{font-size:22px}.fee-current strong{font-size:43px}.fee-current>small{font-size:11px}.fee-current>span>span{font-size:12px}.fee-current>span{gap:6px}.fee-decision{grid-template-columns:1fr;padding:22px 19px;gap:16px;margin-top:18px}.fee-decision-copy>span{font-size:13px}.fee-decision-copy>strong{font-size:20px}.fee-decision-copy>p{font-size:12px}.fee-decision-amount strong{font-size:56px}.fee-decision-amount>span>span{font-size:13px}.fee-decision>.btn{grid-column:auto}.fee-options legend{font-size:16px}.fee-review strong{font-size:24px}.form-card .form-summary{padding:14px 15px}.form-summary strong{font-size:28px}}
 @media(prefers-reduced-motion:reduce){.fee-option{transition:none}}
+.fee-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.fee-card{min-width:0;border:1px solid var(--line);border-radius:16px;background:var(--cream);padding:30px;cursor:default}
+.fee-card-heading{display:flex;align-items:center;gap:16px;padding-bottom:25px;border-bottom:1px solid var(--line)}
+.fee-card-icon{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:14px;background:var(--cta);color:var(--brand)}
+.fee-card-icon svg{width:29px;height:29px}
+.fee-card-heading h3{font-size:25px;line-height:1.5;font-weight:600;margin:0 0 3px;color:var(--ink)}
+.fee-card-heading p{font-size:14px;color:var(--muted);line-height:1.8;margin:0}
+.fee-card .fee-comparison{justify-content:flex-start;gap:30px;margin-top:27px;align-items:center}
+.fee-card .fee-current{min-width:0}.fee-card .fee-current strong{font-size:60px}
+.fee-card .fee-before{min-width:75px}.fee-card .fee-before s{font-size:25px}
+.fee-card-total{margin:18px 0 0;font-size:13px;color:var(--muted)}
+.pricing-clear .pricing-bottom{justify-content:space-between;gap:22px}
+@media(max-width:1000px){.fee-cards{gap:16px}.fee-card{padding:24px}.fee-card .fee-comparison{gap:22px}.fee-card .fee-current strong{font-size:50px}}
+@media(max-width:700px){.fee-cards{grid-template-columns:1fr}.fee-card{padding:24px}.fee-card .fee-comparison{gap:30px}.fee-card .fee-current strong{font-size:56px}.fee-card-heading{padding-bottom:20px}.fee-card .fee-comparison{margin-top:22px}.pricing-clear .pricing-bottom{align-items:stretch;flex-direction:column}.pricing-clear .pricing-bottom .btn{width:100%}}
+@media(max-width:380px){.fee-card{padding:20px 16px}.fee-card-heading{gap:12px}.fee-card-heading h3{font-size:23px}.fee-card-icon{width:46px;height:46px}.fee-card .fee-comparison{gap:18px}.fee-card .fee-current strong{font-size:48px}.fee-card .fee-before{min-width:56px}.fee-card .fee-before s{font-size:22px}}
 
 /* Academic and professional backgrounds */
 .backgrounds-section{background:var(--white)}
@@ -342,21 +357,24 @@ html[dir=ltr] .experience-section .gallery :is(.image-button:first-child,.galler
   </button>
 </article>
 </div></div></section><section id="cohort" class="section soft"><div class="wrap"><div class="section-head"><span class="eyebrow" lang="ar" dir="rtl">مصر · يناير 2027</span><h2>دفعة مصر — يناير 2027</h2><p>تدريب حضوري باللغة العربية مع المصطلحات الإنجليزية والتطبيق على منصة GriidAI.</p></div><div class="split cohort"><div class="card"><div class="iconbox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18"/></svg></div><h3>بدء الدفعة: السبت 16 يناير 2027</h3><p>24 ساعة تدريبية. يُحدد الجدول التفصيلي حسب تنظيم الدفعة، ويُشارك مع المقبولين قبل تأكيد الحجز. يمكن إبداء تفضيلك للتدريب المكثف أو الموزع عند التسجيل.</p></div><div class="card"><div class="iconbox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9c0 6-8 13-8 13S4 15 4 9a8 8 0 1 1 16 0z"/><circle cx="12" cy="9" r="3"/></svg></div><h3>مكان انعقاد التدريب</h3><p>59 طريق مصر حلوان الزراعي، المعادي، القاهرة.</p><a class="textlink" href="https://maps.app.goo.gl/Nh7h8xmiipR4ABmU7" target="_blank" rel="noopener">عرض موقع التدريب على الخريطة ↗</a><br><a class="textlink en" href="https://wa.me/201224862862" target="_blank" rel="noopener">WhatsApp +20 122 486 2862</a></div></div></div></section><section id="pricing" class="section pricing-section"><div class="wrap">
-  <div class="section-head"><span class="eyebrow" lang="ar" dir="rtl">برنامج واحد. كل المزايا مشمولة.</span><h2>اعرف رسومك قبل ما تقرر.</h2><p>نفس البرنامج والمزايا للجميع. اختر فئتك لمعرفة إجمالي الرسوم.</p></div>
+  <div class="section-head"><span class="eyebrow" lang="ar" dir="rtl">برنامج واحد. كل المزايا مشمولة.</span><h2>اعرف رسومك قبل ما تقرر.</h2><p>نفس البرنامج والمزايا للجميع، مع رسوم خاصة لطلاب الجامعات.</p></div>
   <div class="pricing-block pricing-clear" id="pricingBlock">
     <div class="pricing-top"><div><span class="eyebrow" lang="ar" dir="rtl">أكاديمية جريد إيه آي · مصر</span><h3>التفكير المكاني لعصر الذكاء الاصطناعي</h3><p>حضوري في المعادي، القاهرة · بدء الدفعة 16 يناير 2027</p></div><span class="saving-pill" data-offer>التسجيل المبكر · وفّر 500 جنيه</span></div>
     <div class="pricing-main">
       <div class="pricing-includes"><span>24 ساعة · 7 وحدات</span><span>مشروع وتطوير سير العمل</span><span>شهادات وفق الاجتياز</span><span>حقيبة أدوات ورصيد منصة</span></div>
-      <fieldset class="fee-options"><legend>اختر فئتك</legend>
-        <label class="fee-option"><input type="radio" name="pricingCategory" id="pricingGeneral" value="professional" checked><span class="fee-category"><strong>السعر العام</strong><small>الخريجون والمتخصصون</small></span><span class="fee-comparison"><span class="fee-before" data-before-price><small>بدلًا من</small><s dir="ltr">4,950</s></span><span class="fee-current"><small data-fee-mode>سعر التسجيل المبكر</small><span><strong data-category-fee="professional" dir="ltr">4,450</strong><span>جنيه مصري</span></span></span></span></label>
-        <label class="fee-option"><input type="radio" name="pricingCategory" id="pricingStudent" value="student"><span class="fee-category"><strong>الطلاب</strong><small>طلاب الجامعات</small></span><span class="fee-comparison"><span class="fee-before" data-before-price><small>بدلًا من</small><s dir="ltr">3,450</s></span><span class="fee-current"><small data-fee-mode>سعر التسجيل المبكر</small><span><strong data-category-fee="student" dir="ltr">2,950</strong><span>جنيه مصري</span></span></span></span></label>
-      </fieldset>
-      <div class="fee-decision" aria-live="polite" aria-atomic="true">
-        <div class="fee-decision-copy"><span>إجمالي رسوم البرنامج لفئتك</span><strong data-selected-category>السعر العام</strong><p>الدفع بعد القبول وتأكيد إجراءات الحجز.</p></div>
-        <div class="fee-decision-amount"><span><strong data-selected-fee dir="ltr">4,450</strong><span>جنيه مصري</span></span><small data-selected-saving>وفّرت 500 جنيه بالتسجيل المبكر</small></div>
-        <a class="btn" href="#register" data-price-apply>قدّم بهذه الفئة ←</a>
+      <div class="fee-cards">
+        <article class="fee-card" aria-labelledby="studentFeeTitle">
+          <div class="fee-card-heading"><span class="fee-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Z"/><path d="M6 11v6c4 3 8 3 12 0v-6M22 9v7"/></svg></span><div><h3 id="studentFeeTitle">الطلاب</h3><p>طلاب الجامعات</p></div></div>
+          <div class="fee-comparison"><div class="fee-current"><small data-fee-mode>سعر التسجيل المبكر</small><span><strong data-category-fee="student" dir="ltr">2,950</strong><span>جنيه مصري</span></span></div><div class="fee-before" data-before-price><small>بدلًا من</small><s dir="ltr">3,450</s></div></div>
+          <p class="fee-card-total">رسوم البرنامج كاملة</p>
+        </article>
+        <article class="fee-card" aria-labelledby="generalFeeTitle">
+          <div class="fee-card-heading"><span class="fee-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12c5 3 13 3 18 0M12 12v4"/></svg></span><div><h3 id="generalFeeTitle">السعر العام</h3><p>الخريجون والمتخصصون</p></div></div>
+          <div class="fee-comparison"><div class="fee-current"><small data-fee-mode>سعر التسجيل المبكر</small><span><strong data-category-fee="professional" dir="ltr">4,450</strong><span>جنيه مصري</span></span></div><div class="fee-before" data-before-price><small>بدلًا من</small><s dir="ltr">4,950</s></div></div>
+          <p class="fee-card-total">رسوم البرنامج كاملة</p>
+        </article>
       </div>
-      <div class="pricing-bottom"><div><p class="deadline" data-deadline>حتى 20 ديسمبر 2026 · 11:59 مساءً بتوقيت القاهرة</p><p>رسوم البرنامج كاملة بالجنيه المصري</p></div></div>
+      <div class="pricing-bottom"><div><p class="deadline" data-deadline>حتى 20 ديسمبر 2026 · 11:59 مساءً بتوقيت القاهرة</p><p>الدفع بعد القبول وتأكيد إجراءات الحجز.</p></div><a class="btn" href="#register">قدّم طلب الانضمام ←</a></div>
     </div>
   </div>
   <p class="pricing-note">الأماكن محدودة. يسري السعر المبكر للمتقدمين خلال الفترة المحددة عند اختيارهم واستكمال إجراءات الحجز خلال مهلة الفريق. تقديم الطلب لا يضمن القبول.</p>
@@ -371,8 +389,7 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], f
 const isEarly=()=>Date.now()<=Date.parse(CONFIG.earlyDeadline);const tier=()=>($('#status').value==='student')?'student':'professional';const cost=key=>CONFIG.prices[key][isEarly()?1:0];
 function prices(){
  const early=isEarly();
- const key=$('#status').value?tier():$('#pricingStudent').checked?'student':'professional';
- $('#pricingGeneral').checked=key==='professional';$('#pricingStudent').checked=key==='student';
+ const key=$('#status').value?tier():'professional';
  $('#pricingBlock').classList.toggle('is-expired',!early);
  $$('[data-offer]').forEach(el=>el.textContent=early?'التسجيل المبكر · وفّر 500 جنيه':'التسجيل بالسعر الأساسي');
  $$('[data-deadline]').forEach(el=>el.textContent=early?'حتى 20 ديسمبر 2026 · 11:59 مساءً بتوقيت القاهرة':'انتهت فترة التسجيل المبكر');
@@ -382,9 +399,6 @@ function prices(){
  $$('[data-before-price]').forEach(el=>el.hidden=!early);
  $$('[data-fee-mode]').forEach(el=>el.textContent=early?'سعر التسجيل المبكر':'السعر الأساسي');
  $$('[data-category-fee]').forEach(el=>el.textContent=fmt(cost(el.dataset.categoryFee)));
- $$('[data-selected-fee]').forEach(el=>el.textContent=fmt(cost(key)));
- $$('[data-selected-category]').forEach(el=>el.textContent=key==='student'?'طلاب الجامعات':'السعر العام');
- $$('[data-selected-saving]').forEach(el=>{el.hidden=!early;el.textContent=early?'وفّرت 500 جنيه بالتسجيل المبكر':''});
  const formFee=$('#status').value?fmt(cost(tier()))+' جنيه مصري':'اختر فئتك أولاً';
  $('#formFee').textContent=formFee;
  $$('[data-review-fee]').forEach(el=>el.textContent=formFee);
@@ -489,21 +503,6 @@ form.addEventListener('submit',async e=>{e.preventDefault();if(!validStep())retu
   const observer=new IntersectionObserver(entries=>{inView=entries[0].isIntersecting;updateState()},{threshold:.35});observer.observe(wheel);
   wheel.classList.add('wheel-ready');selectModule(0);updateState();
  }
-}
-
-</script><script>
-{
- const status=document.getElementById('status');
- function applyPricingCategory(key){
-  if(key==='student')status.value='student';
-  else if(!status.value||status.value==='student')status.value='professional';
-  conditional();
- }
- document.querySelectorAll('[name="pricingCategory"]').forEach(input=>input.addEventListener('change',()=>{if(input.checked)applyPricingCategory(input.value)}));
- document.querySelector('[data-price-apply]').addEventListener('click',()=>{
-  const choice=document.querySelector('[name="pricingCategory"]:checked');
-  applyPricingCategory(choice.value);showStep(0,false);
- });
 }
 
 </script><script>// Keep the two language versions in sync without losing entered form details.
