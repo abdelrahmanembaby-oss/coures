@@ -10,7 +10,9 @@ Images, styles and scripts are embedded in each HTML file; no build is required.
 
 ## Registration
 
-The application form currently runs in preview mode. It does not transmit or register applications. Configure `CONFIG.applicationEndpoint` with the intended backend before accepting real applications.
+The application form sends registrations to the course Google Apps Script endpoint. The server saves all fields to the course Google Sheet, calculates the amount due from the category and registration date, and sends the approved applicant confirmation and administrator notification. The page confirms receipt only after the server verifies the saved row. Repeated submission of the same request ID does not duplicate the registration or notifications.
+
+Applicant confirmation is Arabic; administrator notification is English. Receipt of an application does not confirm admission, a reserved seat or payment.
 
 ## Hosting
 
