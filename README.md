@@ -6,7 +6,7 @@ Arabic and English course landing page.
 - English: https://abdelrahmanembaby-oss.github.io/coures/en.html
 
 The language switch preserves form details within the current browser session.
-Images, styles and scripts are embedded in each HTML file; no build is required.
+Images are shared external WebP assets with responsive previews and lazy loading below the opening section. Keep `assets/` beside `index.html` and `en.html`. Styles and scripts are embedded; no browser-side build is required. Standalone source exports remain available separately.
 
 ## Registration
 
